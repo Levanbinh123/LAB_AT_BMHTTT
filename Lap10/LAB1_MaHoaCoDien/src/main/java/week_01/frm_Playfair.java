@@ -1,0 +1,1 @@
+package week_01; public class frm_Playfair extends CipherForm { public frm_Playfair(){super("Playfair",false);} public static void main(String[] args){javax.swing.SwingUtilities.invokeLater(()->new frm_Playfair().setVisible(true));} }

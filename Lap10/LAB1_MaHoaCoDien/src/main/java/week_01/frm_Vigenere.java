@@ -1,0 +1,1 @@
+package week_01; public class frm_Vigenere extends CipherForm { public frm_Vigenere(){super("Vigenere",false);} public static void main(String[] args){javax.swing.SwingUtilities.invokeLater(()->new frm_Vigenere().setVisible(true));} }

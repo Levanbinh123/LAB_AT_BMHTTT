@@ -1,0 +1,1 @@
+package week_01; public class frm_Autokey extends CipherForm { public frm_Autokey(){super("Autokey",false);} public static void main(String[] args){javax.swing.SwingUtilities.invokeLater(()->new frm_Autokey().setVisible(true));} }

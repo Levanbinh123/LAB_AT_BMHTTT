@@ -1,0 +1,8 @@
+package week_01;
+import javax.swing.*;
+class CipherForm extends LabWindow {
+ JTextArea plain=new JTextArea(4,48), cipher=new JTextArea(4,48), matrix=new JTextArea(5,48); JTextField key=new JTextField(); JComboBox<String> choice=new JComboBox<>(CipherTongHop.ALGORITHMS); boolean combined; String fixed;
+ CipherForm(String name,boolean all){super(all?"CHƯƠNG TRÌNH TỔNG HỢP":name+" Cipher");combined=all;fixed=name;if(all)field("Thuật toán",choice);area("Plaintext",plain);field("Key",key);area("Ciphertext",cipher);key.setText(CipherTongHop.sampleKey(algorithm()));choice.addActionListener(e->key.setText(CipherTongHop.sampleKey(algorithm()))); JPanel b=buttons();button(b,"Encrypt",()->run(true));button(b,"Decrypt",()->run(false));button(b,"Open File",()->{String path=FileTextIO.openText(this,cipher);if(path!=null)status.setText(path);});button(b,"Save File",()->{String path=FileTextIO.saveText(this,cipher,"ciphertext.txt");if(path!=null)status.setText(path);});if(name.equals("Playfair")){matrix.setEditable(false);area("Key Matrix",matrix);button(buttons(),"Generate Key Matrix",()->matrix.setText(PlayfairCipher.getKeyMatrix(key.getText())));}if(all){JPanel c=buttons();button(c,"Kết nối MySQL",()->new frm_KetNoiSQL().setVisible(true));button(c,"Xem lịch sử",()->new frm_LichSu().setVisible(true));}finish();}
+ String algorithm(){return combined?(String)choice.getSelectedItem():fixed;}
+ void run(boolean enc){String input=(enc?plain:cipher).getText();String result=enc?CipherTongHop.encrypt(algorithm(),input,key.getText()):CipherTongHop.decrypt(algorithm(),input,key.getText());(enc?cipher:plain).setText(result);status.setText("Đã "+(enc?"mã hóa":"giải mã")+(combined?". "+HistoryDao.tryInsert(algorithm(),enc?"ENCRYPT":"DECRYPT",input,result):"."));}
+}

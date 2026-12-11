@@ -1,0 +1,1 @@
+package week_01; public class frm_TongHop extends CipherForm { public frm_TongHop(){super("Caesar",true);} public static void main(String[] args){javax.swing.SwingUtilities.invokeLater(()->new frm_TongHop().setVisible(true));} }

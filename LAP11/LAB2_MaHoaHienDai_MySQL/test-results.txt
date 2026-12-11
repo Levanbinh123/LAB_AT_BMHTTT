@@ -1,0 +1,8 @@
+DES: PASS
+TripleDES: PASS
+AES-GCM: PASS
+GCM tamper: PASS
+RC4: PASS
+Twofish: PASS
+AES-CTR: PASS
+SELF-TEST OK: 4 round trips and padding

@@ -1,0 +1,1 @@
+USE LAB2_MaHoaHienDai; SELECT user_id,username,HEX(salt),HEX(password_hash),created_at FROM app_users ORDER BY user_id DESC LIMIT 20; SELECT * FROM crypto_history ORDER BY history_id DESC LIMIT 50; SELECT COUNT(*) FROM crypto_history;

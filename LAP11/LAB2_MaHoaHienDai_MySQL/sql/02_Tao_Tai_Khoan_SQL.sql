@@ -1,0 +1,1 @@
+CREATE USER IF NOT EXISTS 'lab2_user'@'localhost' IDENTIFIED BY 'LabUser@2026'; GRANT SELECT, INSERT ON LAB2_MaHoaHienDai.* TO 'lab2_user'@'localhost';

@@ -1,0 +1,1 @@
+package week_01; public class frm_Transposition extends CipherForm { public frm_Transposition(){super("Transposition",false);} public static void main(String[] args){javax.swing.SwingUtilities.invokeLater(()->new frm_Transposition().setVisible(true));} }

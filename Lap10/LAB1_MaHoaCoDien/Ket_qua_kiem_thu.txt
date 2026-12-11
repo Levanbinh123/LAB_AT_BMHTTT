@@ -1,0 +1,48 @@
+Caesar | 3 | HELLO | KHOOR | HELLO | PASS
+Vigenere | KEY | HELLO | RIJVS | HELLO | PASS
+Rail Fence | 3 | HELLO WORLD | HOREL OLLWD | HELLO WORLD | PASS
+Playfair | KEYWORD | HELLOWORLD | GYIZSCOKCFBU | HELXLOWORLDX | PASS
+Transposition | 2,3,1 | BAOMAT | AAOTBM | BAOMAT | PASS
+Autokey | KEY | HELLO | RIJSS | HELLO | PASS
+k | B?n r? th?
+ 0 | KHOOR
+ 1 | JGNNQ
+ 2 | IFMMP
+ 3 | HELLO <== c? ngh?a nh?t
+ 4 | GDKKN
+ 5 | FCJJM
+ 6 | EBIIL
+ 7 | DAHHK
+ 8 | CZGGJ
+ 9 | BYFFI
+10 | AXEEH
+11 | ZWDDG
+12 | YVCCF
+13 | XUBBE
+14 | WTAAD
+15 | VSZZC
+16 | URYYB
+17 | TQXXA
+18 | SPWWZ
+19 | ROVVY
+20 | QNUUX
+21 | PMTTW
+22 | OLSSV
+23 | NKRRU
+24 | MJQQT
+25 | LIPPS
+K?t lu?n: kh?a k = 3, b?n r? = HELLO
+Ch? | S? l?n | T?n su?t
+ B |  1 |   4.3 %
+ D |  3 |  13.0 %
+ H |  5 |  21.7 %
+ I |  1 |   4.3 %
+ J |  1 |   4.3 %
+ K |  1 |   4.3 %
+ P |  2 |   8.7 %
+ R |  1 |   4.3 %
+ S |  1 |   4.3 %
+ U |  2 |   8.7 %
+ W |  5 |  21.7 %
+T?ng s? ch?: 23
+Known plaintext: KEYKE
